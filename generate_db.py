@@ -8,7 +8,7 @@ fake = Faker()
 random.seed(42)
 np.random.seed(42)
 
-DB_PATH = "/home/claude/ecoinvest.db"
+DB_PATH = "ecoinvest.db"
 conn = sqlite3.connect(DB_PATH)
 cur = conn.cursor()
 
