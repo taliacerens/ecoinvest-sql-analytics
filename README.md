@@ -244,7 +244,7 @@ ecoinvest-sql-analytics/
 ## 👤 About
 
 Built as a portfolio project to demonstrate SQL skills in a **marketing analytics / sustainable finance** context.  
-Questions? Find me on [LinkedIn](https://linkedin.com/in/yourprofile).
+Questions? Find me on [LinkedIn](https://www.linkedin.com/in/taliha-ceren-sahin-491b74271/).
 
 ---
 
